@@ -5,7 +5,7 @@
   **Java · Spring Boot · Microservices · Kafka · Redis · AWS**
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashasvigupta11)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-173B2B?style=for-the-badge&logo=netlify&logoColor=white)](https://yashasviportfolio11.netlify.app/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-173B2B?style=for-the-badge&logo=netlify&logoColor=white)](https://portfolioyashasvi11.netlify.app/#main)
   [![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/gyashasvi85/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gyashasvi85@gmail.com)
 
@@ -196,7 +196,7 @@ problem_solving:
 
 ### Let's connect and build reliable systems.
 
-[LinkedIn](https://linkedin.com/in/yashasvigupta11) · [Portfolio](https://yashasviportfolio11.netlify.app/) · [LeetCode](https://leetcode.com/u/gyashasvi85/) · [Email](mailto:gyashasvi85@gmail.com)
+[LinkedIn](https://linkedin.com/in/yashasvigupta11) · [Portfolio](https://portfolioyashasvi11.netlify.app/#main) · [LeetCode](https://leetcode.com/u/gyashasvi85/) · [Email](mailto:gyashasvi85@gmail.com)
 
 *Building scalable systems, one service at a time.*
 
